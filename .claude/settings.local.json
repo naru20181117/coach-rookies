@@ -31,7 +31,9 @@
       "Bash(npx tsc:*)",
       "Bash(pnpm run:*)",
       "Bash(grep:*)",
-      "WebFetch(domain:luma.com)"
+      "WebFetch(domain:luma.com)",
+      "Bash(pnpm list:*)",
+      "Bash(pnpm update:*)"
     ],
     "deny": []
   }
