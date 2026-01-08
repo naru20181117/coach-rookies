@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     '助け合い、徒党を組んで攻める新米コーチのコミュニティ。AI時代に危機感を持つルーキーコーチが集まり、情報交換やスキル向上を目指します。',
   icons: {
-    icon: '/coach_rookies_透過.png',
+    icon: '/コーチルーキーズロゴ文言.webp',
   },
 }
 

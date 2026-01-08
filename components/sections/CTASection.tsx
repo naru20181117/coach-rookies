@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button'
-import { ArrowRight, Users, MessageCircle } from 'lucide-react'
+import { ArrowRight, Users } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -11,7 +11,7 @@ export default function CTASection() {
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="relative w-36 h-36">
               <Image
-                src="/coach_rookies.png"
+                src="/コーチルーキーズロゴ文言.webp"
                 alt="コーチルーキーズ ロゴ"
                 fill
                 className="object-contain"
@@ -27,9 +27,9 @@ export default function CTASection() {
             一人で悩むのではなく、仲間と一緒に成長しませんか？
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex justify-center">
             <Link
-              href="https://coach-rookies001.peatix.com/"
+              href="https://luma.com/hoq9vs5k"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -37,27 +37,13 @@ export default function CTASection() {
                 size="lg"
                 className="bg-brand-orange hover:bg-brand-orange/90 text-white"
               >
-                イベントの詳細を確認
+                第2回イベントに参加する
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </Link>
-            <Button
-              size="lg"
-              className="bg-brand-green hover:bg-brand-green/90 text-white"
-            >
-              Slackに参加する
-              <MessageCircle className="ml-2 h-5 w-5" />
-            </Button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-12 max-w-md mx-auto">
-            <div className="flex items-center gap-3 text-left">
-              <MessageCircle className="h-8 w-8 text-brand-green flex-shrink-0" />
-              <div>
-                <p className="font-semibold">Slackで交流</p>
-                <p className="text-sm text-gray-600">日常的な情報交換</p>
-              </div>
-            </div>
+          <div className="flex justify-center mt-12">
             <div className="flex items-center gap-3 text-left">
               <Users className="h-8 w-8 text-brand-yellow flex-shrink-0" />
               <div>
