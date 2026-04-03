@@ -29,7 +29,7 @@ export default function CTASection() {
 
           <div className="flex justify-center">
             <Link
-              href="https://luma.com/hoq9vs5k"
+              href="https://luma.com/ow2o5shq"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -37,7 +37,7 @@ export default function CTASection() {
                 size="lg"
                 className="bg-brand-orange hover:bg-brand-orange/90 text-white"
               >
-                第2回イベントに参加する
+                第3回イベントに参加する
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </Link>

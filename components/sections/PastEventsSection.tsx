@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 import {
   Calendar,
   Users,
@@ -11,6 +12,7 @@ import {
   BookOpen,
   Users2,
   ExternalLink,
+  Camera,
 } from 'lucide-react'
 import { pastEvents } from '@/data/pastEvents'
 import { PastEvent } from '@/types/event'
@@ -62,6 +64,25 @@ const EventCard = ({ event, index, onSelect }: EventCardProps) => {
       <div className="absolute -inset-1 bg-section-gradient-orange rounded-xl blur opacity-20 group-hover:opacity-40 transition-opacity"></div>
 
       <div className="relative bg-white/90 backdrop-blur rounded-lg shadow-lg hover:shadow-2xl transition-all group-hover:scale-105 overflow-hidden">
+        {/* Event photo thumbnail */}
+        {event.photos && event.photos.length > 0 && (
+          <div className="relative h-40 w-full">
+            <Image
+              src={event.photos[0]}
+              alt={event.title}
+              fill
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+            {event.photos.length > 1 && (
+              <div className="absolute bottom-2 right-2 bg-black/60 text-white text-xs px-2 py-1 rounded-full flex items-center gap-1">
+                <Camera className="w-3 h-3" />
+                {event.photos.length}
+              </div>
+            )}
+          </div>
+        )}
+
         {/* Color accent bar */}
         <div
           className={`h-1 w-full bg-gradient-to-r ${
@@ -344,6 +365,30 @@ const EventDetailModal = ({ event, onClose }: EventDetailModalProps) => {
                     </li>
                   ))}
                 </ul>
+              </div>
+            )}
+
+            {event.photos && event.photos.length > 0 && (
+              <div>
+                <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
+                  <Camera className="w-5 h-5 text-brand-orange" />
+                  イベントの様子
+                </h3>
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+                  {event.photos.map((photo, index) => (
+                    <div
+                      key={index}
+                      className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow"
+                    >
+                      <Image
+                        src={photo}
+                        alt={`${event.title} の様子 ${index + 1}`}
+                        fill
+                        className="object-cover hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                  ))}
+                </div>
               </div>
             )}
           </div>

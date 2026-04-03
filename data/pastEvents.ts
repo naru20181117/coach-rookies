@@ -2,6 +2,63 @@ import { PastEvent } from '@/types/event'
 
 export const pastEvents: PastEvent[] = [
   {
+    id: 'event-002',
+    title: '【第二回】ルーキーなコーチ勉強会&飲み会',
+    date: '2026-02-07',
+    type: 'study',
+    venue: '都内某所',
+    attendees: 18,
+    description: 'Coach Rookies第2回イベント。「あなたのプロフィールを書き出すヒント」をテーマに、自己紹介が苦手な人でも"らしさ"を言葉にできるようワークショップを開催しました。勉強会の後は懇親会も開催し、より深いネットワーキングが生まれました。',
+    sessions: [
+      {
+        title: 'オープニング＆アイスブレイク',
+        speaker: {
+          name: '主催者チーム',
+          title: 'Coach Rookies'
+        },
+        description: '参加者同士の自己紹介と場の雰囲気づくり'
+      },
+      {
+        title: 'プロフィール作成のコツ紹介',
+        speaker: {
+          name: '佐久間徹',
+          title: '講師'
+        },
+        description: '自己紹介が苦手な人でも"らしさ"を言葉にするためのヒントを共有'
+      },
+      {
+        title: 'ディスカッション＆交流タイム',
+        speaker: {
+          name: '参加者全員',
+          title: ''
+        },
+        description: '学んだ内容をもとにディスカッションし、情報交換を実施'
+      }
+    ],
+    learnings: [
+      '自分の"らしさ"を言語化することの大切さ',
+      'プロフィール作成は自己理解を深めるプロセスでもある',
+      '他者からのフィードバックで新たな強みを発見できる',
+      '新米コーチ同士だからこそ共感し合える悩みがある'
+    ],
+    connections: [
+      '18名の新米コーチが集結し、活発な交流が生まれた',
+      '懇親会でより深い関係性が構築された',
+      'プロフィール作成の相互フィードバックグループが誕生'
+    ],
+    outcomes: [
+      '参加者それぞれが自分らしいプロフィールの土台を作成',
+      '継続的な学び合いのコミュニティが強化された',
+      '第3回イベントへの期待と参加意欲が高まった'
+    ],
+    photos: [
+      '/event_2/event2_group.jpg',
+      '/event_2/event2_session.jpg',
+      '/event_2/event2_party.jpg'
+    ],
+    eventUrl: 'https://luma.com/hoq9vs5k'
+  },
+  {
     id: 'event-001',
     title: '【第一回】ルーキーなコーチを集めた勉強会&飲み会',
     date: '2024-11-30',
@@ -58,6 +115,10 @@ export const pastEvents: PastEvent[] = [
       '月1回の定期勉強会開催が決定',
       'オンライン練習会も週1回開催することに',
       '次回は「傾聴」をテーマにした実践的なワークショップを企画'
+    ],
+    photos: [
+      '/event_1/event1_presentation.jpg',
+      '/event_1/event1_party.jpg'
     ],
     eventUrl: 'https://coach-rookies001.peatix.com/view'
   }

@@ -58,19 +58,19 @@ export default function HeroSection() {
           <div className="flex flex-wrap justify-center gap-8">
             <div className="text-center">
               <div className="text-2xl font-bold text-brand-blue mb-1">
-                15名+
+                33名+
               </div>
               <div className="text-sm text-gray-600">メンバー</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-bold text-brand-orange mb-1">
-                1回
+                2回
               </div>
               <div className="text-sm text-gray-600">開催済み</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-bold text-brand-green mb-1">
-                2/7
+                4/11
               </div>
               <div className="text-sm text-gray-600">次回開催</div>
             </div>
@@ -86,13 +86,13 @@ export default function HeroSection() {
               </h2>
               <div className="space-y-2">
                 <h3 className="font-bold text-gray-800">
-                  第2回ルーキーなコーチ勉強会&飲み会
+                  第3回ルーキーなコーチ勉強会&飲み会
                 </h3>
                 <div className="flex flex-col gap-2 text-sm">
                   <div className="flex items-center gap-2">
                     <div className="w-2 h-2 bg-brand-blue/70 rounded-full"></div>
                     <span className="font-medium text-gray-700">
-                      2026年2月7日（土）14:30〜17:00
+                      2026年4月11日（土）14:30〜17:00
                     </span>
                   </div>
                   <div className="flex items-center gap-2">
@@ -100,7 +100,7 @@ export default function HeroSection() {
                     <span className="font-medium text-gray-700">都内某所</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-gray-500">
-                    <span>参加費: 1,500円 + 懇親会費: 6,000円程度</span>
+                    <span>参加費: 1,500円（会場費）+ 懇親会費: 約5,000円</span>
                   </div>
                 </div>
               </div>
@@ -109,7 +109,7 @@ export default function HeroSection() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="https://luma.com/hoq9vs5k"
+              href="https://luma.com/ow2o5shq"
               target="_blank"
               rel="noopener noreferrer"
               className="group"
@@ -118,7 +118,7 @@ export default function HeroSection() {
                 size="default"
                 className="relative overflow-hidden bg-gradient-to-r from-brand-orange to-brand-orange/90 hover:from-brand-orange/90 hover:to-brand-orange text-white px-6 py-3 shadow-lg hover:shadow-xl transition-all rounded-xl font-medium hover:scale-105"
               >
-                第2回イベントに参加する
+                第3回イベントに参加する
               </Button>
             </Link>
             <Link href="#past-events" className="group">
