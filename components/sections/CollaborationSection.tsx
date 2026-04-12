@@ -5,7 +5,7 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card'
-import { Users, Lightbulb, Target, Sparkles } from 'lucide-react'
+import { Users, Lightbulb, Target, Sparkles, Rocket } from 'lucide-react'
 import Image from 'next/image'
 
 interface Collaboration {
@@ -18,7 +18,7 @@ interface Collaboration {
   image?: string
 }
 
-const collaborations: Collaboration[] = [
+const mainCollaborations: Collaboration[] = [
   {
     id: 'music-coaching',
     title: '音楽部活 × コーチング',
@@ -36,16 +36,29 @@ const collaborations: Collaboration[] = [
     participants: ['カツコチ運営', 'Brighty開発チーム', 'プロコーチ20名'],
     outcome: '累計100名以上の学生に1000時間超のコーチングを無償提供',
     icon: <Target className="h-8 w-8 text-brand-blue" />,
-    image: '/Brightyカツコチコラボ.webp',
+    image: '/collaboration/brighty_katsukochi.webp',
   },
+  {
+    id: 'tsg-coaching',
+    title: 'TOKYO STARTUP GATEWAY × Coach Rookies',
+    description:
+      'Coach Rookiesで繋がったコーチ仲間がTOKYO STARTUP GATEWAY 2026で体験コーチングを共同実施。起業・スタートアップ志望の若者にコーチングの価値を届けました。',
+    participants: ['Coach Rookiesメンバー', 'Brighty', '起業志望者40名'],
+    outcome: '4時間で40名に体験セッション実施、37名が新規登録（CVR 18.5%）',
+    icon: <Rocket className="h-8 w-8 text-brand-yellow" />,
+    image: '/collaboration/tsg_coaching.webp',
+  },
+]
+
+const subCollaborations: Collaboration[] = [
   {
     id: 'peer-coaching',
     title: '相互コーチングネットワーク',
     description:
-      'イベント参加者同士でペアを組み、定期的な相互コーチングを実施。お互いの成長を支え合う関係性が生まれています。',
+      'イベント参加者同士でペアを組み、定期的な相互コーチングを実施。',
     participants: ['新米コーチ同士', '経験者コーチ'],
     outcome: '20組以上のペアが継続的に活動中',
-    icon: <Users className="h-8 w-8 text-brand-green" />,
+    icon: <Users className="h-5 w-5 text-brand-green" />,
   },
 ]
 
@@ -69,7 +82,7 @@ export default function CollaborationSection() {
         </div>
 
         <div className="grid gap-8 lg:grid-cols-3">
-          {collaborations.map((collab) => (
+          {mainCollaborations.map((collab) => (
             <Card
               key={collab.id}
               className="overflow-hidden hover:shadow-lg transition-shadow duration-300"
@@ -122,7 +135,22 @@ export default function CollaborationSection() {
           ))}
         </div>
 
-        <div className="mt-12 text-center">
+        {/* 補足的なコラボレーション */}
+        <div className="mt-8 flex justify-center">
+          {subCollaborations.map((collab) => (
+            <div
+              key={collab.id}
+              className="flex items-center gap-3 px-5 py-3 bg-gray-50 rounded-full text-sm text-gray-600"
+            >
+              {collab.icon}
+              <span className="font-medium">{collab.title}</span>
+              <span className="text-gray-400">|</span>
+              <span>{collab.outcome}</span>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-8 text-center">
           <p className="text-lg text-gray-600">
             次のコラボレーションの主役は、あなたかもしれません
           </p>

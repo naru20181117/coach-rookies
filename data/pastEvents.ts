@@ -2,6 +2,66 @@ import { PastEvent } from '@/types/event'
 
 export const pastEvents: PastEvent[] = [
   {
+    id: 'event-003',
+    title: '【第三回】ルーキーなコーチ勉強会&飲み会',
+    date: '2026-04-11',
+    type: 'study',
+    venue: '都内某所',
+    attendees: 20,
+    description: 'Coach Rookies第3回イベント。「オフラインイベントはいいぞ」をテーマに、リアルの場でコーチングを届ける価値と実践事例を共有しました。勉強会の後は懇親会も開催し、より深いネットワーキングが生まれました。',
+    sessions: [
+      {
+        title: 'オープニング＆アイスブレイク',
+        speaker: {
+          name: '主催者チーム',
+          title: 'Coach Rookies'
+        },
+        description: '参加者同士の自己紹介と場の雰囲気づくり'
+      },
+      {
+        title: 'オフラインイベントはいいぞ',
+        speaker: {
+          name: '塚崎成寛',
+          title: 'Brighty代表'
+        },
+        description: 'TOKYO STARTUP GATEWAY 2026での体験コーチング実施事例を共有。オンラインだけでは届かない層へのアプローチ方法を解説'
+      },
+      {
+        title: 'ディスカッション＆交流タイム',
+        speaker: {
+          name: '参加者全員',
+          title: ''
+        },
+        description: '学んだ内容をもとにディスカッションし、情報交換を実施'
+      }
+    ],
+    learnings: [
+      'オフラインイベントのコンバージョン率はSNSの約10倍（18.5%）',
+      '「コーチングは自分に関係ない」という認識を体験で変えられる',
+      '変化志向の高い参加者層への文脈選定が重要',
+      '15〜20分のミニセッションでも価値を届けられる'
+    ],
+    connections: [
+      'Coach Rookiesで誘ったコーチ仲間がTOKYO STARTUP GATEWAYで一緒に体験コーチングを実施',
+      '4時間で40名の体験セッション、37名の新規ユーザー登録を獲得（CVR 18.5%）',
+      '参加者同士でオフラインイベント企画の相談が生まれた'
+    ],
+    outcomes: [
+      'オフラインでコーチングを届ける具体的な方法論を獲得',
+      '「体験したら受けてみたくなった」という声の重要性を実感',
+      '第4回イベントへの期待と参加意欲が高まった'
+    ],
+    photos: [
+      '/event_3/event3_group.jpg',
+      '/event_3/event3_session.jpg',
+      '/event_3/event3_slide1.png',
+      '/event_3/event3_slide2.png',
+      '/event_3/event3_slide3.png',
+      '/event_3/event3_slide4.png'
+    ],
+    eventUrl: 'https://luma.com/ow2o5shq'
+  },
+  {
     id: 'event-002',
     title: '【第二回】ルーキーなコーチ勉強会&飲み会',
     date: '2026-02-07',
