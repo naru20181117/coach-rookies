@@ -40,8 +40,9 @@ export const futureEvent: UpcomingEvent = {
 }
 
 // 統計情報
+// 累計参加者: 第1回15名 + 第2回18名 + 第3回20名 + 第4回14名 = 67名
 export const communityStats = {
-  memberCount: '70名+',
+  memberCount: '65名+',
   eventsHeld: 4,
   nextEventDate: '8/23',
 }
