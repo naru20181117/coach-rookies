@@ -5,17 +5,19 @@ import Link from 'next/link'
 export default function MembersSection() {
   const members = [
     {
-      name: 'なるさん',
-      role: '運営',
-      description: 'AIツールを活用したコーチングの先駆者',
+      name: 'なる',
+      role: '合同会社OpenMI 代表 / プロコーチ / エンジニア',
+      description:
+        'コーチマッチングサービス「Brighty」運営。ICFジャパン運営委員。「コーチングを民主化する」をミッションに活動中。',
       color: 'bg-brand-orange',
       image: '/naru_imgJPG.JPG',
       link: 'https://www.brighty.site/naru',
     },
     {
-      name: 'ゆうたさん',
-      role: '共同運営',
-      description: 'コミュニティ運営とイベント企画担当',
+      name: 'ゆうた',
+      role: '合同会社 信じ家 代表 / CTI認定コーチ',
+      description:
+        '化学メーカーで15年勤務後、37歳で独立。個人・チーム・家族向けコーチングを提供。大切にしている言葉は「そのままで、ええよ」。',
       color: 'bg-brand-blue',
       image: '/yuta.png',
       link: 'https://shinjiya.com/',

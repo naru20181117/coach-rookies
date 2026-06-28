@@ -2,6 +2,7 @@ import { Button } from '@/components/ui/button'
 import { ArrowRight, Users } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
+import { nextEvent } from '@/data/upcomingEvents'
 
 export default function CTASection() {
   return (
@@ -29,7 +30,7 @@ export default function CTASection() {
 
           <div className="flex justify-center">
             <Link
-              href="https://luma.com/4v6anb77"
+              href={nextEvent.eventUrl}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -37,7 +38,7 @@ export default function CTASection() {
                 size="lg"
                 className="bg-brand-orange hover:bg-brand-orange/90 text-white"
               >
-                第4回イベントに参加する
+                {nextEvent.shortTitle}イベントに参加する
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </Link>

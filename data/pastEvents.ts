@@ -2,6 +2,63 @@ import { PastEvent } from '@/types/event'
 
 export const pastEvents: PastEvent[] = [
   {
+    id: 'event-004',
+    title: '【第四回】ルーキーなコーチ勉強会&飲み会',
+    date: '2026-06-27',
+    type: 'study',
+    venue: '東京都千代田区内神田',
+    attendees: 23,
+    description: 'Coach Rookies第4回イベント。「税理士コーチが教える！お金の残し方セミナー」をテーマに、コーチとして活動していくうえで最低限知っておきたいお金の残し方について学びました。勉強会の後は懇親会も開催し、より深いネットワーキングが生まれました。',
+    sessions: [
+      {
+        title: 'オープニング＆アイスブレイク',
+        speaker: {
+          name: '主催者チーム',
+          title: 'Coach Rookies'
+        },
+        description: '参加者同士の自己紹介と場の雰囲気づくり'
+      },
+      {
+        title: '税理士コーチが教える！お金の残し方セミナー',
+        speaker: {
+          name: 'ゲストスピーカー',
+          title: '税理士（税理士歴15年）'
+        },
+        description: 'コーチとして活動していくうえで最低限知っておきたいお金の残し方について、実務経験とリアルな事例を交えて講演'
+      },
+      {
+        title: 'ディスカッション＆交流タイム',
+        speaker: {
+          name: '参加者全員',
+          title: ''
+        },
+        description: '学んだ内容をもとにディスカッションし、情報交換を実施'
+      }
+    ],
+    learnings: [
+      'コーチ業における税金・お金の基礎知識',
+      '確定申告や経費の考え方',
+      '副業・フリーランスとしてのお金の管理方法',
+      '税理士視点でのコーチビジネスのアドバイス'
+    ],
+    connections: [
+      '23名の新米コーチが集結し、活発な交流が生まれた',
+      '懇親会でより深い関係性が構築された',
+      'お金に関する悩みを共有し、具体的な解決策を得られた'
+    ],
+    outcomes: [
+      'コーチとしての経済的な基盤づくりの知識を獲得',
+      '税務に関する不安が軽減された',
+      '第5回イベントへの期待と参加意欲が高まった'
+    ],
+    photos: [
+      '/event_4/event4_party1.jpg',
+      '/event_4/event4_party2.jpg',
+      '/event_4/event4_party3.jpg'
+    ],
+    eventUrl: 'https://luma.com/4v6anb77'
+  },
+  {
     id: 'event-003',
     title: '【第三回】ルーキーなコーチ勉強会&飲み会',
     date: '2026-04-11',

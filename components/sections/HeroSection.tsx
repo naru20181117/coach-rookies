@@ -2,6 +2,7 @@ import { Button } from '@/components/ui/button'
 import { Calendar, MapPin } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
+import { nextEvent, futureEvent, communityStats } from '@/data/upcomingEvents'
 
 export default function HeroSection() {
   return (
@@ -58,19 +59,19 @@ export default function HeroSection() {
           <div className="flex flex-wrap justify-center gap-8">
             <div className="text-center">
               <div className="text-2xl font-bold text-brand-blue mb-1">
-                50名+
+                {communityStats.memberCount}
               </div>
               <div className="text-sm text-gray-600">メンバー</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-bold text-brand-orange mb-1">
-                3回
+                {communityStats.eventsHeld}回
               </div>
               <div className="text-sm text-gray-600">開催済み</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-bold text-brand-green mb-1">
-                6/27
+                {communityStats.nextEventDate}
               </div>
               <div className="text-sm text-gray-600">次回開催</div>
             </div>
@@ -86,24 +87,50 @@ export default function HeroSection() {
               </h2>
               <div className="space-y-2">
                 <h3 className="font-bold text-gray-800">
-                  第4回ルーキーなコーチ勉強会&飲み会
+                  {nextEvent.title}
                 </h3>
                 <p className="text-sm text-brand-orange font-medium">
-                  税理士コーチが教える！個人事業主のお金の残し方セミナー
+                  {nextEvent.theme}
                 </p>
                 <div className="flex flex-col gap-2 text-sm">
                   <div className="flex items-center gap-2">
                     <div className="w-2 h-2 bg-brand-blue/70 rounded-full"></div>
                     <span className="font-medium text-gray-700">
-                      2026年6月27日（土）14:30〜17:00
+                      {nextEvent.dateDisplay} {nextEvent.time}
                     </span>
                   </div>
                   <div className="flex items-center gap-2">
                     <MapPin className="h-4 w-4 text-brand-green/70" />
-                    <span className="font-medium text-gray-700">都内某所</span>
+                    <span className="font-medium text-gray-700">{nextEvent.venue}</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-gray-500">
-                    <span>参加費: 1,500円（会場費）+ 懇親会費: 約5,000円</span>
+                    <span>{nextEvent.price}</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* 次々回イベント予告 */}
+              <div className="pt-4 border-t border-gray-200">
+                <div className="flex items-center justify-between mb-2">
+                  <span className="text-xs bg-brand-blue/10 text-brand-blue px-2 py-0.5 rounded-full font-medium">次々回予告</span>
+                  <a
+                    href={futureEvent.eventUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs text-brand-orange hover:text-brand-orange/80 font-medium"
+                  >
+                    詳細を見る →
+                  </a>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-gray-700 text-sm">
+                    {futureEvent.title}
+                  </h3>
+                  <div className="flex items-center gap-2 text-sm">
+                    <div className="w-2 h-2 bg-brand-green/70 rounded-full"></div>
+                    <span className="font-medium text-gray-600">
+                      {futureEvent.dateDisplay} {futureEvent.time}
+                    </span>
                   </div>
                 </div>
               </div>
@@ -112,7 +139,7 @@ export default function HeroSection() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="https://luma.com/4v6anb77"
+              href={nextEvent.eventUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="group"
@@ -121,7 +148,7 @@ export default function HeroSection() {
                 size="default"
                 className="relative overflow-hidden bg-gradient-to-r from-brand-orange to-brand-orange/90 hover:from-brand-orange/90 hover:to-brand-orange text-white px-6 py-3 shadow-lg hover:shadow-xl transition-all rounded-xl font-medium hover:scale-105"
               >
-                第4回イベントに参加する
+                {nextEvent.shortTitle}イベントに参加する
               </Button>
             </Link>
             <Link href="#past-events" className="group">
