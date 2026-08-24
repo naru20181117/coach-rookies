@@ -60,14 +60,14 @@ export default function HeroSection() {
             コーチルーキーズ
           </h1>
           <p className="mt-5 text-xl font-semibold text-gray-700 md:text-2xl">
-            AI時代を勝ち抜く新米コーチの徒党
+            仲間とつながり、新しい挑戦を形にする
           </p>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-gray-600">
-            うまくいった話だけでなく、活動の中で感じた苦労や失敗も持ち寄り、みんなで次の一歩を考えるコミュニティです。
+            苦労や失敗だけでなく、一人ひとりの興味や強みも持ち寄る。一人では生まれない企画や事業を、仲間と一緒に形にしていくコミュニティです。
           </p>
-          {/* 🧠 フレーミング効果：不足ではなく、これから伸ばす成長段階として対象者を示す */}
+          {/* 🧠 フレーミング効果：個人の不足ではなく、力を掛け合わせて生まれる可能性を示す */}
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-gray-500">
-            コーチングスクール受講中・卒業後など、基礎を学び、これから実践・集客・売上を伸ばしていきたいルーキーコーチのためのコミュニティです。
+            コーチングの基礎を学び、活動を始めたルーキーコーチが、ネットワークを広げ、力を合わせて新しい企画や事業を形にするための場です。
           </p>
 
           <div className="mt-8 flex justify-center gap-10 sm:gap-16">

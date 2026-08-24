@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: SITE_NAME,
   title: {
-    default: '駆け出しコーチ向けイベント・交流会｜コーチルーキーズ',
+    default: '仲間と新しい挑戦を形にするコーチコミュニティ｜コーチルーキーズ',
     template: `%s｜${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -33,11 +33,14 @@ export const metadata: Metadata = {
     'コーチ 勉強会',
     'コーチング 東京',
     'ルーキーコーチ',
+    'コーチ コミュニティ',
+    'コーチ コラボレーション',
   ],
   openGraph: {
-    title: '実績を伸ばしたいルーキーコーチへ｜コーチルーキーズ',
+    title:
+      '仲間と新しい企画や事業を形にするコーチコミュニティ｜コーチルーキーズ',
     description:
-      '基礎を学び、これから実績・集客・売上を伸ばしたいコーチへ。2ヶ月に1回、東京でオフライン開催する勉強会・交流イベントです。',
+      '興味や強みを持ち寄り、ネットワークを広げ、コラボレーションや新しい事業を仲間と形にするコミュニティです。',
     type: 'website',
     url: absoluteUrl('/'),
     locale: 'ja_JP',
@@ -48,15 +51,16 @@ export const metadata: Metadata = {
         url: '/og.png',
         width: 1200,
         height: 630,
-        alt: 'コーチルーキーズ｜実績を伸ばしたいルーキーコーチ向けオフライン勉強会・交流イベント',
+        alt: 'コーチルーキーズ｜強みを持ち寄り、仲間と新しい企画や事業を形にするコミュニティ',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: '実績を伸ばしたいルーキーコーチへ｜コーチルーキーズ',
+    title:
+      '仲間と新しい企画や事業を形にするコーチコミュニティ｜コーチルーキーズ',
     description:
-      '2ヶ月に1回、東京で開催するルーキーコーチ向けオフライン勉強会・交流イベントです。',
+      '強みを掛け合わせ、コラボレーションや新しい事業を形にするルーキーコーチのコミュニティです。',
     images: ['/og.png'],
   },
   robots: {

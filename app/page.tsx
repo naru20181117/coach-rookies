@@ -38,7 +38,7 @@ export default function Home() {
         name: SITE_NAME,
         url: absoluteUrl('/'),
         description:
-          '基礎を学び、これから実績・集客・売上を伸ばしたいルーキーコーチが、苦労や失敗も持ち寄って共に成長するコミュニティ',
+          '興味や強み、苦労や失敗を持ち寄り、仲間とコラボレーションや新しい事業を形にするルーキーコーチのコミュニティ',
         logo: {
           '@type': 'ImageObject',
           url: absoluteUrl('/logo-mark.png'),
@@ -50,7 +50,7 @@ export default function Home() {
         '@type': 'WebPage',
         '@id': webPageId,
         url: absoluteUrl('/'),
-        name: '駆け出しコーチ向けイベント・交流会｜コーチルーキーズ',
+        name: '仲間と新しい挑戦を形にするコーチコミュニティ｜コーチルーキーズ',
         description: SITE_DESCRIPTION,
         isPartOf: { '@id': websiteId },
         about: { '@id': organizationId },
@@ -68,7 +68,7 @@ export default function Home() {
         '@id': eventId,
         name: nextEvent.title,
         description:
-          'コーチングスクール受講中・卒業後など、基礎を学び、これから活動を伸ばしたいルーキーコーチ向けオフライン勉強会・交流イベント',
+          '活動を始めたルーキーコーチが、興味や強みを持ち寄り、仲間とのつながりや新しいコラボレーションを生み出すオフラインイベント',
         startDate: nextEvent.startAt,
         endDate: nextEvent.endAt,
         eventStatus: 'https://schema.org/EventScheduled',

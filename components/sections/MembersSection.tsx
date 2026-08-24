@@ -136,11 +136,11 @@ export default function MembersSection() {
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-orange mt-2" />
-                  <span>集客や売上をこれから伸ばしていきたい方</span>
+                  <span>自分の興味や強みから新しい企画を生み出したい方</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-orange mt-2" />
-                  <span>活動中の仲間と切磋琢磨したい方</span>
+                  <span>仲間とネットワークを広げ、力を合わせたい方</span>
                 </li>
               </ul>
             </div>
