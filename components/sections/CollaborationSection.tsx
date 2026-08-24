@@ -5,8 +5,9 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card'
-import { Users, Lightbulb, Target, Sparkles, Rocket } from 'lucide-react'
+import { Lightbulb, Target, Rocket } from 'lucide-react'
 import Image from 'next/image'
+import Link from 'next/link'
 
 interface Collaboration {
   id: string
@@ -16,6 +17,7 @@ interface Collaboration {
   outcome: string
   icon: React.ReactNode
   image?: string
+  href?: string
 }
 
 const mainCollaborations: Collaboration[] = [
@@ -37,46 +39,29 @@ const mainCollaborations: Collaboration[] = [
     outcome: '累計100名以上の学生に1000時間超のコーチングを無償提供',
     icon: <Target className="h-8 w-8 text-brand-blue" />,
     image: '/collaboration/brighty_katsukochi.webp',
+    href: 'https://www.brighty.site/coaching/students?utm_source=coach-rookies&utm_medium=referral&utm_campaign=community-site&utm_content=katsukochi-collaboration',
   },
   {
     id: 'tsg-coaching',
-    title: 'TOKYO STARTUP GATEWAY × Coach Rookies',
+    title: 'TOKYO STARTUP GATEWAY × コーチルーキーズ',
     description:
-      'Coach Rookiesで繋がったコーチ仲間がTOKYO STARTUP GATEWAY 2026で体験コーチングを共同実施。起業・スタートアップ志望の若者にコーチングの価値を届けました。',
-    participants: ['Coach Rookiesメンバー', 'Brighty', '起業志望者40名'],
+      'コーチルーキーズで繋がったコーチ仲間がTOKYO STARTUP GATEWAY 2026で体験コーチングを共同実施。起業・スタートアップ志望の若者にコーチングの価値を届けました。',
+    participants: ['コーチルーキーズメンバー', 'Brighty', '起業志望者40名'],
     outcome: '4時間で40名に体験セッション実施、37名が新規登録（CVR 18.5%）',
     icon: <Rocket className="h-8 w-8 text-brand-yellow" />,
     image: '/collaboration/tsg_coaching.webp',
   },
 ]
 
-const subCollaborations: Collaboration[] = [
-  {
-    id: 'peer-coaching',
-    title: '相互コーチングネットワーク',
-    description:
-      'イベント参加者同士でペアを組み、定期的な相互コーチングを実施。',
-    participants: ['新米コーチ同士', '経験者コーチ'],
-    outcome: '20組以上のペアが継続的に活動中',
-    icon: <Users className="h-5 w-5 text-brand-green" />,
-  },
-]
-
 export default function CollaborationSection() {
   return (
-    <section
-      id="collaborations"
-      className="py-16 bg-gradient-to-b from-white to-gray-50"
-    >
+    <section id="collaborations" className="bg-gray-50 py-16 md:py-24">
       <div className="container px-4 md:px-6">
-        <div className="text-center mb-12">
-          <div className="flex justify-center mb-4">
-            <Sparkles className="h-12 w-12 text-brand-orange" />
-          </div>
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl mb-4">
+        <div className="mb-12 text-center">
+          <h2 className="text-3xl font-bold tracking-tight text-gray-800 md:text-4xl">
             生まれたコラボレーション
           </h2>
-          <p className="mx-auto max-w-2xl text-lg text-gray-600">
+          <p className="mx-auto mt-4 max-w-2xl leading-7 text-gray-600">
             コーチルーキーズから生まれた、新しい価値創造の事例をご紹介します
           </p>
         </div>
@@ -85,7 +70,7 @@ export default function CollaborationSection() {
           {mainCollaborations.map((collab) => (
             <Card
               key={collab.id}
-              className="overflow-hidden hover:shadow-lg transition-shadow duration-300"
+              className={`relative overflow-hidden rounded-xl border-gray-100 bg-white shadow-sm transition-shadow duration-300 hover:shadow-md ${collab.href ? 'cursor-pointer' : ''}`}
             >
               {collab.image && (
                 <div className="relative h-32 w-full bg-gray-50">
@@ -126,27 +111,24 @@ export default function CollaborationSection() {
                   <h4 className="font-semibold text-sm text-gray-700 mb-1">
                     成果
                   </h4>
-                  <p className="text-sm text-brand-blue font-medium">
+                  <p className="text-sm font-semibold text-gray-700">
                     {collab.outcome}
                   </p>
                 </div>
               </CardContent>
+              {collab.href && (
+                <Link
+                  href={collab.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${collab.title}の詳細を見る`}
+                  className="absolute inset-0 z-10 rounded-xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-blue/40"
+                >
+                  {/* 🧠 フィッツの法則：カード全体をクリック対象にして操作しやすくする */}
+                  <span className="sr-only">{collab.title}の詳細を見る</span>
+                </Link>
+              )}
             </Card>
-          ))}
-        </div>
-
-        {/* 補足的なコラボレーション */}
-        <div className="mt-8 flex justify-center">
-          {subCollaborations.map((collab) => (
-            <div
-              key={collab.id}
-              className="flex items-center gap-3 px-5 py-3 bg-gray-50 rounded-full text-sm text-gray-600"
-            >
-              {collab.icon}
-              <span className="font-medium">{collab.title}</span>
-              <span className="text-gray-400">|</span>
-              <span>{collab.outcome}</span>
-            </div>
           ))}
         </div>
 
