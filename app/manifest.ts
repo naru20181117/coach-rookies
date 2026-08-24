@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'コーチルーキーズ',
     short_name: 'コーチルーキーズ',
     description:
-      '実績・集客・売上を伸ばしたいルーキーコーチ向けオフライン勉強会・交流イベント',
+      '強みを持ち寄り、仲間とコラボレーションや新しい事業を形にするルーキーコーチのコミュニティ',
     start_url: '/',
     display: 'standalone',
     background_color: '#fff9f1',

@@ -10,10 +10,10 @@ export default function CTASection() {
         {/* 🧠 ピーク・エンドの法則：ページの最後にも次回日程と行動を明快に再提示 */}
         <div className="mx-auto max-w-3xl space-y-7 text-center">
           <h2 className="text-3xl font-bold tracking-tight text-gray-800 md:text-4xl">
-            苦労も失敗も、一人で抱え込まない
+            一人のアイデアを、みんなの事業へ
           </h2>
           <p className="text-lg leading-8 text-gray-600">
-            同じように試行錯誤する仲間と、オフラインでゆっくり話しませんか？
+            興味や得意を持ち寄り、仲間と新しい企画を始めませんか？
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-gray-600">
             <span className="inline-flex items-center gap-2">

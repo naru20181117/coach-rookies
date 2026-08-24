@@ -37,7 +37,7 @@ export default function ConceptSection() {
             「助け合い、徒党を組んで攻める」
           </p>
           <p className="mx-auto max-w-3xl text-base leading-8 text-gray-600 md:text-lg">
-            成功事例だけでなく、苦労や失敗も率直に持ち寄ります。一人の経験をみんなの学びに変えながら、共に成長していくコミュニティです。
+            苦労や失敗、興味や得意も率直に持ち寄ります。互いの力を掛け合わせ、一人ではできない企画や事業を仲間と動かしていくコミュニティです。
           </p>
         </div>
 

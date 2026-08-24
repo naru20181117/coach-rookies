@@ -4,15 +4,15 @@ export default function BenefitsSection() {
   const supportingBenefits = [
     {
       icon: TrendingUp,
-      title: '刺激を受け、視野が広がる',
+      title: '強みを掛け合わせられる',
       description:
-        '新しい挑戦や躍進を続ける人の姿に触れ、自分の可能性や次の選択肢が広がる',
+        '自分の得意と仲間の得意を組み合わせ、一人では形にできなかったアイデアを動かせる',
     },
     {
       icon: Handshake,
-      title: '肩を並べて成長できる',
+      title: '一緒に形にできる',
       description:
-        '一方的に教わるのではなく、お互いの経験を持ち寄りながら一緒に成長していける',
+        '相談して終わるのではなく、企画やコラボレーションを仲間と一緒に形にしていける',
     },
     {
       icon: MessageCircle,
@@ -30,7 +30,7 @@ export default function BenefitsSection() {
             参加メリット
           </h2>
           <p className="mx-auto max-w-[700px] text-gray-600">
-            最大のメリットは、今まさに活動している仲間たちと出会い、その輪に入れることです。
+            最大のメリットは、今まさに活動している仲間と出会い、個人ではできない挑戦を一緒に動かせることです。
           </p>
         </div>
 
@@ -45,10 +45,10 @@ export default function BenefitsSection() {
                 コーチルーキーズ最大のメリット
               </p>
               <h3 className="text-2xl font-bold leading-snug text-gray-800 md:text-3xl">
-                今、動いているコーチたちの輪に入れる
+                活動中のコーチと、新しい挑戦を形にできる
               </h3>
               <p className="mt-4 max-w-3xl text-base leading-8 text-gray-600 md:text-lg">
-                活発に活動し、次の挑戦へ進んでいる参加者と直接出会えます。同じ場で肩を並べ、互いに刺激を受けながら、一緒に成長していけるコミュニティです。
+                それぞれの得意やネットワークを持つ参加者と直接出会えます。同じ場でアイデアを語り、力を掛け合わせ、企画や事業を形にしていけるコミュニティです。
               </p>
             </div>
           </div>
