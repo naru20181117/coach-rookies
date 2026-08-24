@@ -1,85 +1,70 @@
-import { Users, Network, TrendingUp } from 'lucide-react'
+import Image from 'next/image'
 
 export default function ConceptSection() {
   const goals = [
     {
-      icon: Users,
-      gradient: 'bg-section-gradient-orange',
-      title: '情報交換',
+      image: '/images/concept/share-struggles.webp',
+      imageAlt: '3人のコーチが悩みや失敗を持ち寄って話すイラスト',
+      title: '苦労を持ち寄る',
       description:
-        'AIツールやコーチング手法の最新情報を共有し、みんなで学び合う',
+        'コーチとして活動する中で直面した悩みや、うまくいかなかった経験も安心して話せる',
     },
     {
-      icon: Network,
-      gradient: 'bg-section-gradient-blue',
-      title: 'ネットワーク',
-      description: '同世代のコーチとのつながりを構築し、支え合える仲間を作る',
+      image: '/images/concept/learn-from-failure.webp',
+      imageAlt: '失敗を振り返りながら一緒に積み木を組み直すイラスト',
+      title: '失敗から学ぶ',
+      description:
+        '誰かの失敗を責めるのではなく、そこから得た気づきをみんなの学びに変える',
     },
     {
-      icon: TrendingUp,
-      gradient: 'bg-section-gradient-green',
-      title: 'スキル向上',
-      description: '実践的なフィードバックで成長を加速し、一緒にレベルアップ',
+      image: '/images/concept/interests-connect-alpha.webp',
+      imageAlt: '4人のコーチがそれぞれの興味を示し、共通点からつながるイラスト',
+      title: '興味からつながる',
+      description:
+        '自分の興味や取り組みたいことを言葉にすると、仲間との共通点が見つかり、新しいコラボレーションが生まれる',
     },
   ]
 
   return (
-    <section className="py-20 md:py-24 relative overflow-hidden">
-      {/* Background with subtle gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-white to-brand-blue-light/5"></div>
-
-      {/* Floating elements */}
-      <div className="absolute top-10 right-10 w-32 h-32 bg-brand-yellow/10 rounded-full blur-xl"></div>
-      <div className="absolute bottom-10 left-10 w-40 h-40 bg-brand-green/10 rounded-full blur-xl"></div>
-
-      <div className="container px-4 md:px-6 relative z-10">
-        <div className="text-center space-y-6 mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-brand-orange to-brand-blue bg-clip-text text-transparent">
+    <section className="relative overflow-hidden bg-white py-20 md:py-24">
+      <div className="container relative px-4 md:px-6">
+        {/* 🧠 チャンキング：理念と3つの行動を明確に分け、認知負荷を抑える */}
+        <div className="mb-14 space-y-5 text-center">
+          <h2 className="text-3xl font-bold tracking-tight text-gray-800 md:text-4xl">
             コンセプト
           </h2>
-          <p className="text-2xl md:text-3xl text-gray-800 font-bold">
+          <p className="text-2xl font-bold text-gray-800 md:text-3xl">
             「助け合い、徒党を組んで攻める」
           </p>
-          <p className="mx-auto max-w-[900px] text-lg text-gray-600 leading-relaxed">
-            AI時代に危機感を持つ新米・ルーキーコーチが集まり、
-            <br />
-            お互いの経験や知識を共有しながら、共に成長していくコミュニティです。
-            <br />
-            <strong className="text-brand-orange">
-              4つの色が交わるように、多様性の中で一体となって進んでいきます。
-            </strong>
+          <p className="mx-auto max-w-3xl text-base leading-8 text-gray-600 md:text-lg">
+            成功事例だけでなく、苦労や失敗も率直に持ち寄ります。一人の経験をみんなの学びに変えながら、共に成長していくコミュニティです。
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {goals.map((goal, index) => {
-            const Icon = goal.icon
-            return (
-              <div key={index} className="group relative overflow-hidden">
-                {/* Gradient border effect */}
-                <div
-                  className={`absolute -inset-1 ${goal.gradient} rounded-2xl blur opacity-25 group-hover:opacity-50 transition-opacity`}
-                ></div>
-
-                <div className="relative flex flex-col items-center text-center space-y-6 p-8 rounded-xl bg-white/90 backdrop-blur shadow-lg hover:shadow-xl transition-all group-hover:scale-105">
-                  <div className="relative">
-                    <div
-                      className={`absolute inset-0 ${goal.gradient} rounded-full blur-md opacity-30`}
-                    ></div>
-                    <div className="relative p-4 rounded-full bg-white shadow-lg">
-                      <Icon className="h-8 w-8 text-gray-700" />
-                    </div>
-                  </div>
-                  <h3 className="text-xl font-bold text-gray-800">
-                    {goal.title}
-                  </h3>
-                  <p className="text-gray-600 leading-relaxed">
-                    {goal.description}
-                  </p>
-                </div>
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-3">
+          {goals.map((goal) => (
+            <div
+              key={goal.title}
+              className="flex h-full flex-col rounded-xl border border-gray-100 bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+            >
+              {/* 🧠 画像優位性効果：抽象的な価値を具体的な場面として先に理解できるようにする */}
+              <div className="relative h-56 w-full overflow-hidden rounded-lg bg-white">
+                <Image
+                  src={goal.image}
+                  alt={goal.imageAlt}
+                  fill
+                  sizes="(max-width: 767px) calc(100vw - 80px), 290px"
+                  className="object-contain"
+                />
               </div>
-            )
-          })}
+              <h3 className="mt-4 text-xl font-bold text-gray-800">
+                {goal.title}
+              </h3>
+              <p className="mt-3 text-sm leading-7 text-gray-600">
+                {goal.description}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

@@ -11,66 +11,71 @@ export default function ActivitiesSection() {
   const activities = [
     {
       icon: Brain,
-      title: 'コーチング勉強会',
+      title: 'ルーキーなコーチ勉強会',
       description:
-        'コーチングの実践や最新知見を学び合い、互いの成長につなげる場です。',
+        '毎回テーマを設け、参加者の実体験をもとに学び合うオフラインの勉強会です。',
       features: [
-        '実践事例や気づきの共有',
-        '最新情報や学びの提供',
-        '多様な視点でディスカッション',
+        '実体験をもとにした話題提供',
+        '参加者同士の対話',
+        '明日から試せる気づき',
       ],
     },
     {
       icon: MessageSquare,
-      title: 'AIやツールの勉強会',
+      title: '苦労・失敗のシェア',
       description:
-        '最新のAIツールや各種ツールの活用方法を学び、コーチングに活かす方法を探求します。',
+        '活動の中で直面した悩みや失敗を持ち寄り、同じ目線の仲間と一緒に考えます。',
       features: [
-        'ChatGPT/Claudeの活用術',
-        'プロンプトエンジニアリング',
-        'AIツールの比較・選定',
+        '集客や活動上の悩み',
+        '失敗から得た学び',
+        '次に試したいことの整理',
       ],
     },
     {
       icon: Coffee,
-      title: '交流会/飲み会',
+      title: '勉強会後の飲み会',
       description:
-        'リラックスした雰囲気でネットワーキングを深め、お互いの悩みを共有します。',
-      features: ['カジュアルな情報交換', 'キャリア相談', '仲間づくり'],
+        '勉強会の後は飲み会へ。リラックスした雰囲気だからこそ話せる本音を大切にしています。',
+      features: ['気軽な相談', '本音での対話', '継続して支え合える仲間づくり'],
     },
   ]
 
   return (
-    <section className="py-16 md:py-24">
+    <section className="bg-gray-50 py-16 md:py-24">
       <div className="container px-4 md:px-6">
-        <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
+        <div className="mb-12 space-y-4 text-center">
+          <h2 className="text-3xl font-bold tracking-tight text-gray-800 md:text-4xl">
             活動内容
           </h2>
           <p className="mx-auto max-w-[700px] text-gray-600">
-            月に1〜2回、オンラインまたはオフラインで集まり、学びと交流を深めます。
+            これから実績・集客・売上を伸ばしたいルーキーコーチ向けのオフラインイベントを、2ヶ月に1回、東京都内で開催。勉強会と飲み会を通して、苦労や失敗も含めて学び合います。
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-8 md:grid-cols-3">
           {activities.map((activity, index) => {
             const Icon = activity.icon
             return (
-              <Card key={index} className="hover:shadow-lg transition-shadow">
+              <Card
+                key={index}
+                className="rounded-xl border-gray-100 bg-white shadow-sm transition-shadow hover:shadow-md"
+              >
                 <CardHeader>
-                  <div className="flex items-center gap-3 mb-2">
-                    <div className="p-2 rounded-lg bg-brand-blue/10">
+                  <div className="mb-2 flex items-center gap-3">
+                    <div className="rounded-lg bg-brand-blue/10 p-2">
                       <Icon className="h-6 w-6 text-brand-blue" />
                     </div>
                     <CardTitle className="text-xl">{activity.title}</CardTitle>
                   </div>
-                  <CardDescription>{activity.description}</CardDescription>
+                  <CardDescription className="leading-6">
+                    {activity.description}
+                  </CardDescription>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-2">
                     {activity.features.map((feature, idx) => (
                       <li key={idx} className="flex items-start gap-2">
-                        <div className="w-1.5 h-1.5 rounded-full bg-brand-orange mt-2" />
+                        <div className="mt-2 h-1.5 w-1.5 rounded-full bg-brand-orange" />
                         <span className="text-sm text-gray-600">{feature}</span>
                       </li>
                     ))}

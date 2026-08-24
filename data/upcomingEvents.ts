@@ -1,8 +1,11 @@
 export interface UpcomingEvent {
   id: string
+  edition: number
   title: string
   shortTitle: string
   date: string
+  startAt: string
+  endAt: string
   dateDisplay: string
   time: string
   venue: string
@@ -13,36 +16,24 @@ export interface UpcomingEvent {
 
 // 次回イベント
 export const nextEvent: UpcomingEvent = {
-  id: 'event-005',
-  title: '第5回ルーキーなコーチ勉強会&飲み会',
-  shortTitle: '第5回',
-  date: '2026-08-23',
-  dateDisplay: '2026年8月23日（日）',
-  time: '14:30〜17:00',
-  venue: '東京都内',
-  theme: 'AI時代を生き抜くコーチたちの学びと挑戦の場',
-  price: '参加費: 1,500円（会場費）+ 懇親会費: 約5,000円',
-  eventUrl: 'https://luma.com/1gg82ft0',
-}
-
-// 次々回イベント
-export const futureEvent: UpcomingEvent = {
   id: 'event-006',
+  edition: 6,
   title: '第6回ルーキーなコーチ勉強会&飲み会',
   shortTitle: '第6回',
   date: '2026-10-31',
+  startAt: '2026-10-31T14:30:00+09:00',
+  endAt: '2026-10-31T17:00:00+09:00',
   dateDisplay: '2026年10月31日（土）',
   time: '14:30〜17:00',
   venue: '東京都内',
-  theme: 'AI時代を生き抜くコーチたちの学びと挑戦の場',
-  price: '参加費: 1,500円（会場費）+ 懇親会費: 約5,000円',
+  theme: '苦労や失敗も持ち寄り、みんなで次の一歩を考える場',
+  price: '参加費: 1,500円（会場費）+ 懇親会費: 実費',
   eventUrl: 'https://luma.com/3guqanzn',
 }
 
 // 統計情報
-// 累計参加者: 第1回15名 + 第2回18名 + 第3回20名 + 第4回14名 = 67名
 export const communityStats = {
-  memberCount: '65名+',
-  eventsHeld: 4,
-  nextEventDate: '8/23',
+  // 第1〜4回67名 + 第5回21名 = 延べ88名をもとに保守的に表示
+  participantCount: '85名+',
+  eventsHeld: nextEvent.edition - 1,
 }

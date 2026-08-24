@@ -5,12 +5,12 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 222 18% 18%;
     --card: 0 0% 100%;
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
-    --primary: 222.2 47.4% 11.2%;
+    --primary: 13 100% 59%;
     --primary-foreground: 210 40% 98%;
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
@@ -36,8 +36,83 @@
   * {
     border-color: hsl(var(--border));
   }
+  html {
+    scroll-behavior: smooth;
+  }
   body {
     background-color: hsl(var(--background));
     color: hsl(var(--foreground));
+    font-family: 'Avenir Next', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: #f9d71c;
+    color: #181b18;
+  }
+}
+
+@layer components {
+  .event-moments-marquee {
+    width: 100%;
+    overflow: hidden;
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 5%,
+      black 95%,
+      transparent
+    );
+  }
+
+  .event-moments-track {
+    display: flex;
+    width: max-content;
+    gap: 1rem;
+    animation: event-moments-scroll 55s linear infinite;
+  }
+
+  .event-moments-group {
+    display: flex;
+    flex-shrink: 0;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .event-moments-marquee:hover .event-moments-track,
+  .event-moments-marquee:focus-within .event-moments-track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes event-moments-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-50% - 0.5rem));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .event-moments-marquee {
+    overflow-x: auto;
+    mask-image: none;
+  }
+
+  .event-moments-track {
+    animation: none;
   }
 }
